@@ -13,6 +13,39 @@ Welcome to the DownloadManagerPlus wiki!
 
     downloader.start();
 
+downloadManager دانلود منیجر اندروید می باشد.
+
+downloadId یک مشخصه یکتا می باشد که توسط آن دانلود مورد نظر شناسایی می شود.
+
+listener:
+
+    DownloadListener listener = new DownloadListener() {
+        @Override
+        public void OnComplete(String msg) {}
+
+        @Override
+        public void OnPause(String msg, String reason) {}
+
+        @Override
+        public void OnPending(String msg) {}
+
+        @Override
+        public void OnFail(String msg, String reason) {}
+
+        @Override
+        public void OnCancel(String msg) {}
+
+        @Override
+        public void OnRunning(int percent, int mTotalBytes, int mDownloadedBytes) {}
+
+        @Override
+        public void OnMessage(String msg) {}
+    };
+
+گرفتن درصد دانلود:
+
+    downloader.showProgress();
+
 کنسل کردن دانلود:
   
     downloader.cancel(downloadId);
@@ -20,6 +53,10 @@ Welcome to the DownloadManagerPlus wiki!
 تشخیص وضعیت دانلود:
  
     downloader.getStatus(downloadId)
+
+حذف فایل دانلود شده:
+
+    downloader.deleteFile(downloadId);
 
 وضعیت های دانلود بصورت زیر می باشند:
 
@@ -31,6 +68,3 @@ Welcome to the DownloadManagerPlus wiki!
     DownloadStatus.RUNNING
     DownloadStatus.NONE
 
-downloadManager دانلود منیجر اندروید می باشد.
-
-downloadId یک مشخصه یکتا می باشد که توسط آن دانلود مورد نظر شناسایی می شود.
