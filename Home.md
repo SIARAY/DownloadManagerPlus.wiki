@@ -17,6 +17,8 @@ downloadManager دانلود منیجر اندروید می باشد.
 
 downloadId یک مشخصه یکتا می باشد که توسط آن دانلود مورد نظر شناسایی می شود.
 
+saveDownloadHistory(downloadId) برای ذخیره تاریخچه دانلود برای بدست آوردن مجدد مشخصات آن.
+
 listener:
 
     DownloadListener listener = new DownloadListener() {
