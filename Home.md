@@ -38,7 +38,7 @@ listener:
         public void OnCancel(String msg) {}
 
         @Override
-        public void OnRunning(int percent, int mTotalBytes, int mDownloadedBytes) {}
+        public void OnRunning(int percent, int totalBytes, int downloadedBytes) {}
 
         @Override
         public void OnMessage(String msg) {}
@@ -60,13 +60,5 @@ listener:
 
     downloader.deleteFile(downloadId);
 
-وضعیت های دانلود بصورت زیر می باشند:
 
-    DownloadStatus.SUCCESSFUL
-    DownloadStatus.PAUSED
-    DownloadStatus.PENDING
-    DownloadStatus.FAILED
-    DownloadStatus.CANSELED
-    DownloadStatus.RUNNING
-    DownloadStatus.NONE
 
