@@ -23,25 +23,25 @@ listener:
 
     DownloadListener listener = new DownloadListener() {
         @Override
-        public void OnComplete(String msg) {}
+        public void onComplete(String msg) {}
 
         @Override
-        public void OnPause(String msg, String reason) {}
+        public void onPause(String msg, String reason) {}
 
         @Override
-        public void OnPending(String msg) {}
+        public void onPending(String msg) {}
 
         @Override
-        public void OnFail(String msg, String reason) {}
+        public void onFail(String msg, String reason) {}
 
         @Override
-        public void OnCancel(String msg) {}
+        public void onCancel(String msg) {}
 
         @Override
-        public void OnRunning(int percent, int totalBytes, int downloadedBytes) {}
+        public void onRunning(int percent, int totalBytes, int downloadedBytes) {}
 
         @Override
-        public void OnMessage(String msg) {}
+        public void onMessage(String msg) {}
     };
 
 گرفتن درصد دانلود:(زمانی که دانلود شروع می شود نیازی به فراخوانی این متد ندارید اما برای دفعات بعد که دانلود در حال اجرا می باشد این متد باید فراخوانی شود.)
@@ -58,7 +58,7 @@ listener:
 
 حذف فایل دانلود شده:
 
-    downloader.deleteFile(downloadId);
+    downloader.deleteFile(downloadId, deleteListener);
 
 
 
