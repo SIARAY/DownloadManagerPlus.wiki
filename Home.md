@@ -7,7 +7,7 @@ Welcome to the DownloadManagerPlus wiki!
 
     Downloader downloader = new Downloader(context, downloadManager, url)
          .setListener(listener)
-         .saveDownloadHistory(downloadId)
+         .setDownloadId(downloadId)
          .setDestinationDir(path, fileName)
          .setNotificationTitle(notificationTitle));
 
@@ -17,7 +17,7 @@ downloadManager دانلود منیجر اندروید می باشد.
 
 downloadId یک مشخصه یکتا می باشد که توسط آن دانلود مورد نظر شناسایی می شود.
 
-saveDownloadHistory(downloadId) برای ذخیره تاریخچه دانلود برای بدست آوردن مجدد مشخصات آن.
+setDownloadId(downloadId) برای ذخیره تاریخچه دانلود برای بدست آوردن مجدد مشخصات آن.
 
 listener:
 
