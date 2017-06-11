@@ -23,25 +23,23 @@ listener:
 
     DownloadListener listener = new DownloadListener() {
         @Override
-        public void onComplete(String msg) {}
+        public void onComplete() {}
 
         @Override
-        public void onPause(String msg, String reason) {}
+        public void onPause(int percent, DownloadReason reason) {}
 
         @Override
-        public void onPending(String msg) {}
+        public void onPending(int percent) {}
 
         @Override
-        public void onFail(String msg, String reason) {}
+        public void onFail(int percent, DownloadReason reason) {}
 
         @Override
-        public void onCancel(String msg) {}
+        public void onCancel() {}
 
         @Override
-        public void onRunning(int percent, int totalBytes, int downloadedBytes) {}
+        public void onRunning(int percent, int mTotalBytes, int mDownloadedBytes) {}
 
-        @Override
-        public void onMessage(String msg) {}
     };
 
 گرفتن درصد دانلود:(زمانی که دانلود شروع می شود نیازی به فراخوانی این متد ندارید اما برای دفعات بعد که دانلود در حال اجرا می باشد این متد باید فراخوانی شود.)
@@ -50,15 +48,15 @@ listener:
 
 کنسل کردن دانلود:
   
-    downloader.cancel(downloadId);
+    downloader.cancel(id);
 
 تشخیص وضعیت دانلود:
  
-    downloader.getStatus(downloadId)
+    downloader.getStatus(id)
 
 حذف فایل دانلود شده:
 
-    downloader.deleteFile(downloadId, deleteListener);
+    downloader.deleteFile(id, deleteListener);
 
 
 بدست آوردن آی دی اصلی (آی دی که دانلود منیجر اندروید برای آن در نظر گرفته) دانلود بوسیله آی دی درنظر گرفته برای آن:
