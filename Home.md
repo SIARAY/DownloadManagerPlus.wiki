@@ -5,7 +5,7 @@ Welcome to the DownloadManagerPlus wiki!
 
 دانلود کردن:
 
-    Downloader downloader = new Downloader(context, downloadManager, url)
+    Downloader downloader = Downloader.getInstance(context, downloadManager)
          .setListener(listener)
          .setId(id)
          .setDestinationDir(path, fileName)
