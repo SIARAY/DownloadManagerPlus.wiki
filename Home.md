@@ -13,8 +13,6 @@ Welcome to the DownloadManagerPlus wiki!
 
     downloader.start();
 
-downloadManager دانلود منیجر اندروید می باشد.
-
 id یک مشخصه یکتا می باشد که توسط آن دانلود مورد نظر شناسایی می شود.
 
 setId(id) برای ذخیره تاریخچه دانلود برای بدست آوردن مجدد مشخصات آن.
